@@ -89,7 +89,7 @@ You can override `appsettings` with environment variables (double underscore `__
 | `Plc__Ip` | `192.168.0.71` |
 | `Plc__Rack` | `0` |
 | `Plc__Slot` | `1` |
-| `Plc__CpuType` | `S71500` or `S71200` (match your CPU) |
+| `Plc__CpuType` | e.g. `S71200`, `S71500` (must match CPU; default in repo is `S71200`) |
 | `ASPNETCORE_ENVIRONMENT` | `Production` |
 
 **CORS:** If you open the **Next.js** UI in a browser using `http://<VM_IP>:3000`, the browser will call the API on another origin. Either:

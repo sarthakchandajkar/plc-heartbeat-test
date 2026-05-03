@@ -11,6 +11,6 @@ public sealed class PlcOptions
     /// <summary>Byte offset for DBW (e.g. 6 for DB1.DBW6).</summary>
     public int DbWordByteOffset { get; set; } = 6;
     public double PollSeconds { get; set; } = 1.0;
-    /// <summary>S7.Net CpuType name, e.g. S71500, S71200.</summary>
-    public string CpuType { get; set; } = "S71500";
+    /// <summary>S7.Net CpuType name, e.g. S71200, S71500.</summary>
+    public string CpuType { get; set; } = "S71200";
 }
