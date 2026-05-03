@@ -1,0 +1,6 @@
+@PlcHeartbeat.Api_HostAddress = http://localhost:5192
+
+GET {{PlcHeartbeat.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

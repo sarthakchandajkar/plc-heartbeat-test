@@ -1,0 +1,6 @@
+artifacts/
+.venv/
+**/bin/
+**/obj/
+.vs/
+*.user
